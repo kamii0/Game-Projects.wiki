@@ -1,1 +1,1 @@
-Welcome to the Endless-Runner wiki!
+Welcome to the Game Projects wiki!
