@@ -10,4 +10,6 @@ Every time the player reaches a 50 milestone the speed of the game and movement 
 * 	Power ups	
 * 	Gems
 * 	Coins
+
+
 The game is a survival quick pace endless runner so you can never truly win this game. The game is to challenge how far you can make it without dyeing in the game. The farther you survive the high your score gets and the more difficult the game gets as you farther progress in the game.
