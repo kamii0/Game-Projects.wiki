@@ -1,11 +1,19 @@
-1)	Game Overview
-a)	Game Concept
-i)	My game is about a Mage Ninja called Blue she is not like other Ninjas she has very powerful abilities. For as long as she knows she lives with her grandpa but one day her powers started to show up. Her grandpa knew that his granddaughter would be in great danger, so he decided for her safety that to protect her he hid her. However, while Blue was living her seclusive lifestyle she made the mistake of using her powers. Soon after there is countless pursuit of people wanting to steal her powers came. All that Blue knows to do is fight or die trying. If the player manages to get overwhelmed by the enemies, it will result in player dying and having to restart the level over again.
-b)	Genre
+## 1)	Game Overview
+### a)	Game Concept
+i) 	My game is about a Mage Ninja called Blue she is not like other Ninjas she has very powerful abilities. For as long as she knows she lives with her grandpa but one day her powers started to show up. Her grandpa knew that his granddaughter would be in great danger, so he decided for her safety that to protect her he hid her. However, while Blue was living her seclusive lifestyle she made the mistake of using her powers. Soon after there is countless pursuit of people wanting to steal her powers came. All that Blue knows to do is fight or die trying. If the player manages to get overwhelmed by the enemies, it will result in player dying and having to restart the level over again.
+
+
+### b)	Genre
+
 i)	My games genre falls under two categories which is 2d dungeon crawler and fighting game. The genre is that way because the player has to fight of waves of enemy that come towards the player and the reason it is fighting game because the player has to fight off the enemies.
-c)	Target Audience
+
+
+### c)	Target Audience
+
 i)	My game appeals to audience who are fans of rpg and fighting games. My game is aimed for any gender.
-d)	Game Flow Summary
+
+### d)	Game Flow Summary
+
 i)	The game is a side scroller type game, so the player moves left to right and the player is also able to jump. While shooting magic orbs and trying to kill of the enemies.
 e)	Look and feel
 i)	The look and feel in the game is more towards all feeling is lost the background. Is supposed to show a once peaceful place ransacked by evil doers who wish to steal blues powers. Leaving wake and destruction until they found and try to gain the power that blue has.
